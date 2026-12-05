@@ -1,0 +1,4 @@
+PyPupilEXT build used for the PuRe sampling analysis
+PyPupilEXT-0.0.1-cp310-cp310-macosx_14_0_universal2.whl
+SHA-256 d8375fbe4822bbff741e3fd5794aebc37ba917823a54610f40ff29cd01d16919
+Upstream release https://github.com/openPupil/PyPupilEXT/releases/tag/v0.0.1-beta

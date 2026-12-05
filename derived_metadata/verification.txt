@@ -1,0 +1,16 @@
+Review checks
+
+The source of the submitted article matches the NeuroSight source in Downloads
+by SHA-256. Both revised PDFs build from the same manuscript and have
+identical extracted text. The point-by-point replies cover 37 separately
+numbered editor and reviewer points, with locations resolved from the clean
+manuscript's LaTeX references.
+
+All 130,850 eligible LPW frames were evaluated at each of the three new PuRe
+sampling conditions. A native 96-frame smoke run reproduced the archived
+detector predictions and detection flags. The fixed-checkpoint replay used
+821 frames from 66 recordings. Clean coordinate differences from the historical
+outputs had a maximum of 0.1241 LPW pixels and a median below 0.010 pixels
+per model. The standalone statistical archive reproduced eight key tables
+byte-for-byte. Both opset-17 portable models passed graph validation and
+96-clip parity with the PyTorch checkpoints.

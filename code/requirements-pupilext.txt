@@ -1,0 +1,6 @@
+# Detector sampling was rerun on macOS arm64 with Python 3.10.22.
+numpy==1.26.4
+pandas==2.2.2
+opencv-python==4.10.0.84
+# Install the v0.0.1-beta upstream CPython 3.10 wheel. See derived_metadata for SHA-256.
+PyPupilEXT==0.0.1

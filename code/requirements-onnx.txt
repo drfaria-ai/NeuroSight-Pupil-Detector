@@ -1,0 +1,8 @@
+# Export and parity run on macOS arm64 with Python 3.10.
+numpy==1.26.4
+pandas==2.3.3
+scipy==1.11.4
+opencv-python==4.11.0.86
+torch==2.13.0
+onnx==1.21.0
+onnxruntime==1.26.0
