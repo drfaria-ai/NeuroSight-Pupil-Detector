@@ -1,0 +1,7 @@
+{
+  "videos": 66,
+  "frames_per_mode": 130850,
+  "workers": 7,
+  "smoke": false,
+  "seconds_all_modes_including_decoding": 128.41478887526318
+}

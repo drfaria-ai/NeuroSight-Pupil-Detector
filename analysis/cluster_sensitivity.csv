@@ -1,0 +1,4 @@
+threshold,components,singleton_components,min_sequences,median_sequences,max_sequences,cross_fold_links,multi_fold_components,all_openeds_human_frames,retained_human_frames,retained_components_with_human
+0.95,44,18,1,2.0,101,324,5,1494,619,39
+0.98,96,48,1,1.5,7,0,0,1494,1494,96
+0.99,117,75,1,1.0,6,0,0,1494,1494,117
