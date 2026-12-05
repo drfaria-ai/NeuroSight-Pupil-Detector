@@ -17,9 +17,11 @@ The review records preserve the 136 trained configuration/fold/seed combinations
 
 The archives contain model outputs and derived verification records. The raw eye videos, human segmentation masks and derived image arrays remain under the dataset providers' access terms. LPW subject numbers and OpenEDS2020 sequence labels are identifiers native to the public/controlled dataset releases. Full historical training checkpoints are retained in the author's benchmark directory. Only the two checkpoints used for the supplied portable export verification are packaged.
 
-## Reproducibility release
+## Download the reproducibility package
 
-Download [applsci-4742815_Review_Reproducibility.zip](../../releases/tag/applsci-4742815-r1) and extract it into a new directory before running the examples below. The ZIP contains the exact analysis files, benchmark records and portable models referenced in the instructions. Compare its SHA-256 checksum against `RELEASE_SHA256SUMS.txt` to verify the download.
+The source code and revision scripts are in this GitHub repository. The [NeuroSight folder on Google Drive](https://drive.google.com/drive/folders/18jJ5nJd2f-VmVOlHWCa5vT6Wm8hXtkEW?usp=sharing) hosts `applsci-4742815_Review_Reproducibility.zip` (266 MB). The ZIP includes `benchmark_records.zip` with the frozen folds and held-out predictions, the revision analysis outputs, and the portable model exports.
+
+Download the ZIP from Google Drive and extract it into a new directory before running the examples below. Verify the archive against the SHA-256 checksum in [`RELEASE_SHA256SUMS.txt`](RELEASE_SHA256SUMS.txt).
 
 ## Audit tables without training
 
